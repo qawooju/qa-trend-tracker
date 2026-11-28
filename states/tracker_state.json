@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T10:03:26.158859+09:00",
+  "updated": "2026-11-29T08:20:10.287667+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -3905,6 +3905,22 @@
     "dev.to/rammehta1899/ai-code-bottleneck-autonomous-testing-in-cicd-40n6": "2026-11-28",
     "dev.to/testdevlab/ai-testing-and-llm-evaluation-a-practical-guide-for-production-teams-7nd": "2026-11-28",
     "medium.com/@socailmedia131091/mcp-for-qa-why-your-ai-test-agent-needs-tools-not-pasted-logs-5bbde743ece7": "2026-11-28",
-    "medium.com/@shoeb.surya/i-gave-my-app-six-ai-testers-here-is-how-i-build-them-f8e802dd4708": "2026-11-28"
+    "medium.com/@shoeb.surya/i-gave-my-app-six-ai-testers-here-is-how-i-build-them-f8e802dd4708": "2026-11-28",
+    "dev.to/romdevin/prevent-shipped-packaging-failures-by-validating-built-artifacts-in-isolated-environments-4he7": "2026-11-29",
+    "dev.to/golikovichev/the-check-that-ran-in-the-wrong-task-1iho": "2026-11-29",
+    "dev.to/orbitpickle307/11-best-ai-test-automation-tools-for-software-testing-in-2026-5eob": "2026-11-29",
+    "dev.to/golikovichev/every-question-needs-a-source-or-it-is-just-noise-302n": "2026-11-29",
+    "dev.to/randomsquirrel802/6-best-no-code-test-automation-tools-in-2026-22og": "2026-11-29",
+    "dev.to/lumen_ilands/can-you-audit-a-vendors-token-measurement-what-a-bill-proves-and-what-it-cant-3025": "2026-11-29",
+    "dev.to/gabrielanhaia/typingprotocol-or-abcabc-for-python-ports-a-drifting-fake-shows-what-each-catches-47d0": "2026-11-29",
+    "dev.to/acceptpack/write-givenwhenthen-criteria-a-test-can-actually-check-38dl": "2026-11-29",
+    "dev.to/grain64/five-checks-before-you-trust-a-coding-benchmark-score-swe-bench-verified-149-of-500-tasks-fail-1944": "2026-11-29",
+    "dev.to/garyparker/running-only-the-affected-playwright-tests-on-a-pull-request-4-bugs-that-exited-0-4nbb": "2026-11-29",
+    "dev.to/oliviachen7/fastapi-webhooks-de-email-sin-carreras-en-ci-2mj9": "2026-11-29",
+    "dev.to/silviutech/playwright-email-tests-need-a-clock-contract-48m5": "2026-11-29",
+    "alex-ber.medium.com/four-camps-in-the-age-of-ai-agents-33ac46724985": "2026-11-29",
+    "bismabhundi.medium.com/ai-powered-root-cause-analysis-for-playwright-from-test-failure-to-fix-recommendation-5dd64de7a3a7": "2026-11-29",
+    "medium.com/@brolly-academy/how-can-you-test-email-and-phone-links-with-playwright-04ebcd0ef1d3": "2026-11-29",
+    "medium.com/@socailmedia131091/how-do-you-know-your-ai-test-generator-actually-works-c8f2221e4bc1": "2026-11-29"
   }
 }
