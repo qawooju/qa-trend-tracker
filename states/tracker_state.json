@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T08:20:10.287667+09:00",
+  "updated": "2026-11-30T08:40:30.614973+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -3921,6 +3921,23 @@
     "alex-ber.medium.com/four-camps-in-the-age-of-ai-agents-33ac46724985": "2026-11-29",
     "bismabhundi.medium.com/ai-powered-root-cause-analysis-for-playwright-from-test-failure-to-fix-recommendation-5dd64de7a3a7": "2026-11-29",
     "medium.com/@brolly-academy/how-can-you-test-email-and-phone-links-with-playwright-04ebcd0ef1d3": "2026-11-29",
-    "medium.com/@socailmedia131091/how-do-you-know-your-ai-test-generator-actually-works-c8f2221e4bc1": "2026-11-29"
+    "medium.com/@socailmedia131091/how-do-you-know-your-ai-test-generator-actually-works-c8f2221e4bc1": "2026-11-29",
+    "dev.to/jasonmills94/kubernetes-namespaces-for-clean-email-tests-599b": "2026-11-30",
+    "dev.to/rambozambo/293350-then-350350-closing-a-57-vector-gap-by-reading-the-spec-text-only-3672": "2026-11-30",
+    "dev.to/acceptpack/five-vague-words-that-break-acceptance-criteria-2ig3": "2026-11-30",
+    "dev.to/masondelan/when-one-failed-setup-step-makes-three-tests-look-broken-33j9": "2026-11-30",
+    "dev.to/thedoctorau/keep-a-planners-answer-separate-from-a-boundary-drawing-i5l": "2026-11-30",
+    "dev.to/hyunki_lee_8468917e27b63e/autonomous-coding-agent-loop-test-until-it-passes-5ic": "2026-11-30",
+    "dev.to/alejandrorodrom/reproduce-a-bug-or-capture-qa-evidence-in-chrome-record-the-session-and-keep-the-zip-on-your-333m": "2026-11-30",
+    "dev.to/rayyer/the-nudge-that-never-fired-our-email-agent-looked-busy-and-did-nothing-for-two-days-365b": "2026-11-30",
+    "dev.to/ilya_mozerov_867dbdd91feb/twenty-seven-agreeing-answers-became-eleven-exact-rules-54an": "2026-11-30",
+    "dev.to/kotson_vonhagen_129fb3ad9/ben-jia-dong-qian-noshi-yan-xiao-bao-dehuan-chong-shi-yang-tomo-duan-pei-song-tiao-jian-wodoujian-zheng-suruka-1man": "2026-11-30",
+    "dev.to/dowon_yoon_b3927931bc9d38/why-openpyxl-315-silently-misses-excel-theme-color-changes-and-how-to-catch-silent-ai-4bki": "2026-11-30",
+    "dev.to/poh_097a0540e42bf960a88b1/meet-synceta-self-healing-ai-web-e2e-test-automation-with-0-recurring-llm-cost-137e": "2026-11-30",
+    "dev.to/silviutech/playwright-email-tests-need-a-message-contract-hf2": "2026-11-30",
+    "medium.com/wingarc/%E7%B4%8D%E5%BE%97%E3%81%AF%E4%BA%BA%E3%81%A8-%E8%A9%A6%E4%BD%9C%E3%81%AFai%E3%81%A8-%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BC%E3%82%92ai%E3%81%A8%E5%9B%9E%E3%81%97%E3%81%A6%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F-%E5%AF%BE%E8%A9%B1-%E3%81%AE%E8%A9%B1-50f2be8a378e": "2026-11-30",
+    "medium.com/@rajeshkumar1980/the-real-roi-of-ai-in-software-testing-beyond-time-saved-6e4326e62622": "2026-11-30",
+    "bismabhundi.medium.com/building-an-ai-qa-agent-with-cursor-ai-playwright-mcp-and-multi-layer-testing-8854c82b1ae4": "2026-11-30",
+    "medium.com/@qudansdl/stop-rewriting-broken-e2e-tests-every-sprint-inside-synceta-the-zero-llm-cost-self-healing-web-qa-d1813a652124": "2026-11-30"
   }
 }
