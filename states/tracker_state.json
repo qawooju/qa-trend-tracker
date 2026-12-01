@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:40:30.614973+09:00",
+  "updated": "2026-12-01T17:19:32.754981+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -3938,6 +3938,34 @@
     "medium.com/wingarc/%E7%B4%8D%E5%BE%97%E3%81%AF%E4%BA%BA%E3%81%A8-%E8%A9%A6%E4%BD%9C%E3%81%AFai%E3%81%A8-%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BC%E3%82%92ai%E3%81%A8%E5%9B%9E%E3%81%97%E3%81%A6%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F-%E5%AF%BE%E8%A9%B1-%E3%81%AE%E8%A9%B1-50f2be8a378e": "2026-11-30",
     "medium.com/@rajeshkumar1980/the-real-roi-of-ai-in-software-testing-beyond-time-saved-6e4326e62622": "2026-11-30",
     "bismabhundi.medium.com/building-an-ai-qa-agent-with-cursor-ai-playwright-mcp-and-multi-layer-testing-8854c82b1ae4": "2026-11-30",
-    "medium.com/@qudansdl/stop-rewriting-broken-e2e-tests-every-sprint-inside-synceta-the-zero-llm-cost-self-healing-web-qa-d1813a652124": "2026-11-30"
+    "medium.com/@qudansdl/stop-rewriting-broken-e2e-tests-every-sprint-inside-synceta-the-zero-llm-cost-self-healing-web-qa-d1813a652124": "2026-11-30",
+    "medium.com/daangn/slipper-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A1%9C-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%95%B1%EC%9D%84-%EB%94%94%EB%B2%84%EA%B9%85%ED%95%98%EA%B3%A0-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0-042a562b9938": "2026-12-01",
+    "blog.cloudflare.com/pq-is-still-safe": "2026-12-01",
+    "research.google/blog/bringing-climate-risk-into-focus-with-genfocal": "2026-12-01",
+    "aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai": "2026-12-01",
+    "netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da": "2026-12-01",
+    "openai.com/business/customer-stories/netomi-2026": "2026-12-01",
+    "openai.com/index/people-must-remain-in-control-of-the-future": "2026-12-01",
+    "openai.com/business/customer-stories/smart-biz-it-dots": "2026-12-01",
+    "dev.to/evan_355e0089343f226f9453/running-android-emulators-on-a-remote-windows-server-a-practical-checklist-1bh3": "2026-12-01",
+    "dev.to/larkandlever/checkly-headless-recorder-alternative-for-manifest-v3-record-playwright-puppeteer-flows-in-your-47m5": "2026-12-01",
+    "dev.to/speccoding/in-superpowers-sdd-doesnt-mean-spec-driven-heres-what-it-does-with-each-task-101c": "2026-12-01",
+    "dev.to/speccoding/a-spec-without-a-harness-is-a-document-nobody-enforces-39c7": "2026-12-01",
+    "dev.to/beamreachcloud/how-to-test-that-your-aws-honeytokens-still-work-positive-controls-3fjn": "2026-12-01",
+    "dev.to/muhammad_usman_sqa/we-tested-the-ai-prompts-testers-use-most-heres-what-actually-made-the-answers-better-mjo": "2026-12-01",
+    "dev.to/0xstoic_bit/zeroize-cant-reach-everything-so-i-made-my-memory-dump-test-say-exactly-what-it-can-ca2": "2026-12-01",
+    "dev.to/ibrahimhafez1/when-a-node-cli-exits-successfully-after-its-server-fails-to-start-354e": "2026-12-01",
+    "dev.to/lily7858757/how-to-build-ai-powered-qa-agents-that-can-test-report-and-recover-in-production-3fhl": "2026-12-01",
+    "dev.to/binothehencode10/how-to-test-social-media-features-with-fake-hashtags-without-spamming-real-feeds-132g": "2026-12-01",
+    "dev.to/xander-aj3/how-we-detect-medical-emergencies-in-english-kiswahili-and-sheng-without-an-llm-and-what-broke-4dp3": "2026-12-01",
+    "dev.to/silviutech/playwright-email-tests-need-a-fixture-lease-28fd": "2026-12-01",
+    "dev.to/headria/free-tester-swap-apps-or-a-paid-service-how-to-get-your-12-testers-24j8": "2026-12-01",
+    "medium.com/@heshanitharushika123/will-ai-replace-qa-engineers-heres-what-i-think-is-actually-happening-a9a28e3a4751": "2026-12-01",
+    "medium.com/@dingraham01/optimizing-ai-skills-for-qa-1f9778b5da53": "2026-12-01",
+    "medium.com/@to.soniaakhter/playwrights-maxretries-won-t-retry-http-503-fixing-a-failing-health-check-9fa0da358f65": "2026-12-01",
+    "medium.com/@Global_Executive/remote-mcp-server-connecting-ai-coding-agents-to-live-qa-and-test-management-workflows-793fbb6aec9c": "2026-12-01",
+    "medium.com/@socailmedia131091/your-ai-qa-agent-needs-a-permission-model-not-a-better-prompt-74f93f6d73ba": "2026-12-01",
+    "medium.com/@morrismoses149/best-cypress-alternative-for-ai-powered-testing-in-2027-699dbc0e47c1": "2026-12-01",
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-8-testing-ai-agents-that-call-tools-67eab827b11b": "2026-12-01"
   }
 }
