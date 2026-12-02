@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:19:32.754981+09:00",
+  "updated": "2026-12-02T23:53:19.556119+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -3966,6 +3966,31 @@
     "medium.com/@Global_Executive/remote-mcp-server-connecting-ai-coding-agents-to-live-qa-and-test-management-workflows-793fbb6aec9c": "2026-12-01",
     "medium.com/@socailmedia131091/your-ai-qa-agent-needs-a-permission-model-not-a-better-prompt-74f93f6d73ba": "2026-12-01",
     "medium.com/@morrismoses149/best-cypress-alternative-for-ai-powered-testing-in-2027-699dbc0e47c1": "2026-12-01",
-    "medium.com/@moshiur.sqa71/ai-in-sqa-part-8-testing-ai-agents-that-call-tools-67eab827b11b": "2026-12-01"
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-8-testing-ai-agents-that-call-tools-67eab827b11b": "2026-12-01",
+    "blog.cloudflare.com/varlock-joins-cloudflare": "2026-12-02",
+    "medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae": "2026-12-02",
+    "shopify.engineering/webmcp": "2026-12-02",
+    "openai.com/index/openai-aws-reinvent-2026": "2026-12-02",
+    "blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review": "2026-12-02",
+    "blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": "2026-12-02",
+    "dev.to/abhinav_irame/show-dev-making-ai-audit-tests-re-runnable-50eh": "2026-12-02",
+    "dev.to/abmlib/5-things-to-check-before-reusing-an-automation-1a4k": "2026-12-02",
+    "dev.to/silviutech/agentes-llm-reintentos-seguros-para-email-30pa": "2026-12-02",
+    "dev.to/stepan_maksymov_2a0f8236e/a-1600-pixel-photo-in-a-pdf-how-many-pixels-should-android-keep-4685": "2026-12-02",
+    "dev.to/deviqa-solutions/how-to-scale-qa-across-multiple-product-teams-without-losing-standards-3gki": "2026-12-02",
+    "dev.to/qmmughal/pin-legacy-net-pricing-with-a-golden-master-before-an-ai-agent-touches-it-i2": "2026-12-02",
+    "dev.to/kuttyshal/why-82-first-pass-parity-still-needs-97-hand-fixes-per-1000-php-lines-211j": "2026-12-02",
+    "dev.to/leadreef_ai/testing-mobile-friendliness-of-client-sites-with-playwright-2cgh": "2026-12-02",
+    "dev.to/copyright_freebestmusic/ai-can-write-code-but-can-it-really-replace-the-developer-imp": "2026-12-02",
+    "dev.to/madebymonogram/after-the-agent-ships-how-we-run-evals-review-queues-and-drift-checks-34ii": "2026-12-02",
+    "dev.to/cquelle/angular-tests-fail-in-docker-range-undefined-fix-2k3e": "2026-12-02",
+    "dev.to/kamal_kiranyerramilli_02/planning-an-ai-assisted-qa-project-for-small-businesses-my-approach-before-writing-any-tests-508h": "2026-12-02",
+    "dev.to/robonito/playwright-test-agents-planner-generator-and-healer-explained-and-where-they-fall-short-4f7a": "2026-12-02",
+    "medium.com/@alwaysonlabs/testing-a-dental-claim-validation-api-at-100-coverage-without-writing-a-single-payload-by-hand-e856dd3db89f": "2026-12-02",
+    "medium.com/@michael-brown-/how-to-test-ai-agents-a-qa-engineers-playbook-157b0c7a6a42": "2026-12-02",
+    "levelup.gitconnected.com/llm-evaluation-why-evals-are-your-new-unit-tests-in-production-ef3c3f63e6a7": "2026-12-02",
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-10-using-ai-to-write-and-review-test-plans-from-requirements-bc933e7ed5fd": "2026-12-02",
+    "medium.com/@aneeshia/my-claude-skill-logs-bugs-so-my-qa-team-doesnt-have-to-5136a7d8fc7d": "2026-12-02",
+    "bismabhundi.medium.com/testing-non-deterministic-systems-rethinking-traditional-qa-strategies-for-ai-applications-557bacbffef4": "2026-12-02"
   }
 }
