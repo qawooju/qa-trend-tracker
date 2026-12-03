@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:53:19.556119+09:00",
+  "updated": "2026-12-04T04:19:10.621061+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -3991,6 +3991,35 @@
     "levelup.gitconnected.com/llm-evaluation-why-evals-are-your-new-unit-tests-in-production-ef3c3f63e6a7": "2026-12-02",
     "medium.com/@moshiur.sqa71/ai-in-sqa-part-10-using-ai-to-write-and-review-test-plans-from-requirements-bc933e7ed5fd": "2026-12-02",
     "medium.com/@aneeshia/my-claude-skill-logs-bugs-so-my-qa-team-doesnt-have-to-5136a7d8fc7d": "2026-12-02",
-    "bismabhundi.medium.com/testing-non-deterministic-systems-rethinking-traditional-qa-strategies-for-ai-applications-557bacbffef4": "2026-12-02"
+    "bismabhundi.medium.com/testing-non-deterministic-systems-rethinking-traditional-qa-strategies-for-ai-applications-557bacbffef4": "2026-12-02",
+    "medium.com/daangn/%EB%B0%B0%ED%8F%AC-%EC%A4%91-503%EC%97%90%EC%84%9C-%EC%8B%9C%EC%9E%91%ED%95%9C-istio-xds-%EC%A0%84%ED%8C%8C-%EC%A7%80%EC%97%B0-%EA%B0%9C%EC%84%A0%EA%B8%B0-b134d4a80b01": "2026-12-04",
+    "research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers": "2026-12-04",
+    "openai.com/business/customer-stories/intuit": "2026-12-04",
+    "blog.cloudflare.com/project-quantum-leap": "2026-12-04",
+    "openai.com/index/how-we-measure-alignment": "2026-12-04",
+    "openai.com/business/customer-stories/pillsbury": "2026-12-04",
+    "blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": "2026-12-04",
+    "shopify.engineering/bfcm-skate-game": "2026-12-04",
+    "shopify.engineering/treewalker": "2026-12-04",
+    "dev.to/nlocoding/perforce-agentic-gateway-benefits-ai-workflow-orchestration-2026-10mb": "2026-12-04",
+    "dev.to/ericgitangu/an-empty-list-is-not-an-unset-one-a-deploy-default-that-came-back-from-the-dead-3o8a": "2026-12-04",
+    "dev.to/quantiles-io/designing-developer-tools-for-reliable-use-after-context-compaction-2nhn": "2026-12-04",
+    "dev.to/fonnzer/test-for-test-need-testers-for-snapcal-ai-calorie-counter-android-closed-test-38jf": "2026-12-04",
+    "dev.to/huchenyu/a-stranger-reproduced-my-14-dataset-log-parser-in-756-seconds-here-is-the-receipt-5cf5": "2026-12-04",
+    "dev.to/legenyxaiv1/testing-a-60-second-browser-game-before-publishing-2dli": "2026-12-04",
+    "dev.to/stackendbox/a-contact-form-isnt-finished-when-it-returns-200-jib": "2026-12-04",
+    "dev.to/liyancen/near-miss-the-run-that-said-nothing-47e6": "2026-12-04",
+    "dev.to/prikshit/the-tests-pass-does-the-new-kotlin-code-behave-like-the-old-java-1m53": "2026-12-04",
+    "dev.to/diego_damico_c63b934deec/how-we-test-the-sylius-shopping-agent-4dgo": "2026-12-04",
+    "dev.to/sjoffraud/architecture-tests-that-stop-ai-coding-agents-from-growing-god-files-1c49": "2026-12-04",
+    "dev.to/ashkan/testing-ai-generated-code-a-practical-qa-strategy-for-delivery-teams-1ld6": "2026-12-04",
+    "dev.to/willmacpherson/what-is-exploratory-testing-and-can-an-ai-agent-do-it-30pi": "2026-12-04",
+    "aiqualityengineer.cc/what-testers-need-to-learn-and-unlearn-in-the-age-of-ai-4ec9db2b7404": "2026-12-04",
+    "milanbomjantamang.medium.com/ai-code-looks-better-in-review-then-it-reaches-production-8ab8ffeeeff8": "2026-12-04",
+    "medium.com/wingarc/ai%E3%81%AE%E3%82%AC%E3%83%BC%E3%83%89%E3%83%AC%E3%83%BC%E3%83%AB%E3%81%AF-%E3%82%82%E3%81%86%E6%8C%81%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F-jis%E3%83%9E%E3%83%BC%E3%82%AF%E8%AA%8D%E8%A8%BC%E3%81%AEqms%E3%81%A7ai%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BC%E3%82%92%E5%9B%9E%E3%81%97%E3%81%9F%E8%A9%B1-e55e0ae7991b": "2026-12-04",
+    "medium.com/antidote-testing/what-is-exploratory-testing-and-can-an-ai-agent-do-it-c4e9305d9d58": "2026-12-04",
+    "medium.com/@socailmedia131091/when-to-use-playwrights-expect-topass-and-when-it-only-makes-failures-slower-48041da652e4": "2026-12-04",
+    "medium.com/@michael-brown-/playwright-best-practices-what-changes-when-ai-writes-the-tests-7f7b104f5606": "2026-12-04",
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-11-using-ai-to-generate-test-data-without-leaking-real-customer-data-6995632c7113": "2026-12-04"
   }
 }
