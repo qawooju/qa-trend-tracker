@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:37:32.065578+09:00",
+  "updated": "2026-12-06T08:49:07.888157+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4047,6 +4047,23 @@
     "niluka.medium.com/beyond-prompts-understanding-ai-skills-and-reusable-ai-capabilities-d23f9852650f": "2026-12-05",
     "medium.com/@serhatzunluoglu/playwright-nedir-yapay-zek%C3%A2-destekli-geli%C5%9Ftirmede-neden-bu-kadar-%C3%B6nemli-b795ba8fe528": "2026-12-05",
     "medium.com/@testowlai1/the-future-of-software-testing-how-ai-and-no-code-test-automation-are-transforming-qa-bbd7324f3cba": "2026-12-05",
-    "medium.com/@josephwarner079/how-ai-agents-are-rewriting-software-functional-testing-workflows-in-2027-96dd88eb26f5": "2026-12-05"
+    "medium.com/@josephwarner079/how-ai-agents-are-rewriting-software-functional-testing-workflows-in-2027-96dd88eb26f5": "2026-12-05",
+    "martinfowler.com/fragments/2026-12-05.html": "2026-12-06",
+    "openai.com/index/joint-statement-recent-advances-cryptography": "2026-12-06",
+    "dev.to/charlotte_nelson_9aadde70/why-is-my-bmi-calculator-showing-the-wrong-bmi-a-javascript-debugging-checklist-and-a-bug-3659": "2026-12-06",
+    "dev.to/silviutech/agentes-llm-contratos-para-buzones-temporales-pai": "2026-12-06",
+    "dev.to/loach2009/why-i-could-not-replace-windows-gui-testing-with-libernt-and-wine-32na": "2026-12-06",
+    "dev.to/blackpearlmaker/the-blackpearl-verification-challenge-701": "2026-12-06",
+    "dev.to/watsonout/we-ran-300-1000-word-high-school-essays-through-6-humanizers-48ip": "2026-12-06",
+    "dev.to/united_uav/ud50-file-handoff-review-zip-member-names-as-a-namespace-before-extraction-5flj": "2026-12-06",
+    "dev.to/rokaskve/chrome-devtools-can-screenshot-a-page-heres-where-it-stops-387e": "2026-12-06",
+    "dev.to/tidycents/win-back-offer-break-even-with-bigint-strictly-more-is-not-the-same-as-ceil-e97": "2026-12-06",
+    "dev.to/tidycents/debt-snowball-vs-avalanche-in-integer-cents-the-freed-minimum-bug-that-flatters-the-snowball-4l7n": "2026-12-06",
+    "dev.to/rupertdeese/grading-a-sea-blind-ai-graders-on-the-beaufort-scale-5b8m": "2026-12-06",
+    "medium.com/@venkatesh.pappakrishnan/your-ai-agent-says-the-tests-passed-what-did-it-actually-prove-8ba43a4ded12": "2026-12-06",
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-12-using-ai-to-write-release-readiness-reports-without-hiding-bad-news-7960a97e53fb": "2026-12-06",
+    "bismabhundi.medium.com/who-tests-the-ai-tester-validating-autonomous-testing-agents-1a82cd3d7fa0": "2026-12-06",
+    "medium.com/@sonalsrawlekar/will-ai-agents-do-most-of-the-work-of-a-software-tester-by-2027-79a90109e4f4": "2026-12-06",
+    "medium.com/cloudqa/vibium-ai-vs-selenium-vs-playwright-the-2026-test-automation-showdown-7236f207c87d": "2026-12-06"
   }
 }
