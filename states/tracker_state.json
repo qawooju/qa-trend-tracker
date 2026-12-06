@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T08:49:07.888157+09:00",
+  "updated": "2026-12-07T08:53:48.927908+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4064,6 +4064,23 @@
     "medium.com/@moshiur.sqa71/ai-in-sqa-part-12-using-ai-to-write-release-readiness-reports-without-hiding-bad-news-7960a97e53fb": "2026-12-06",
     "bismabhundi.medium.com/who-tests-the-ai-tester-validating-autonomous-testing-agents-1a82cd3d7fa0": "2026-12-06",
     "medium.com/@sonalsrawlekar/will-ai-agents-do-most-of-the-work-of-a-software-tester-by-2027-79a90109e4f4": "2026-12-06",
-    "medium.com/cloudqa/vibium-ai-vs-selenium-vs-playwright-the-2026-test-automation-showdown-7236f207c87d": "2026-12-06"
+    "medium.com/cloudqa/vibium-ai-vs-selenium-vs-playwright-the-2026-test-automation-showdown-7236f207c87d": "2026-12-06",
+    "dev.to/ipapiio/when-http-200-means-no-match-testing-a-json-api-client-2ah7": "2026-12-07",
+    "dev.to/sophiax99/oauth-email-tests-need-evidence-not-trust-2kd": "2026-12-07",
+    "dev.to/john_william_london/testing-currency-display-with-playwright-locales-intl-formatting-and-mocked-rates-3jdc": "2026-12-07",
+    "dev.to/zaydmulani09/my-memory-server-returned-nothing-for-real-questions-here-is-the-fix-1270": "2026-12-07",
+    "dev.to/ilya_mozerov_867dbdd91feb/a-saved-cpu-sample-cannot-tell-you-todays-quota-1ha4": "2026-12-07",
+    "dev.to/united_uav/ud100-review-pipelines-distinguish-dependency-cycles-from-blocked-descendants-p3j": "2026-12-07",
+    "dev.to/fmdatalab/free-test-data-for-italian-e-invoices-fatturapa-with-13-broken-ones-on-purpose-224f": "2026-12-07",
+    "dev.to/trytex/something-had-to-give-why-we-ditched-prs-4mpj": "2026-12-07",
+    "dev.to/krish_pavuluri/40-tests-failed-overnight-group-them-by-reason-before-you-read-one-3b1h": "2026-12-07",
+    "dev.to/dannyamah/my-leaked-key-agent-told-me-to-give-the-attacker-the-new-key-4kfa": "2026-12-07",
+    "dev.to/silviutech/playwright-debug-email-tests-with-event-evidence-5789": "2026-12-07",
+    "medium.com/datadailyread/your-ai-agent-says-the-tests-passed-what-did-it-actually-prove-8ba43a4ded12": "2026-12-07",
+    "medium.com/@victoriaumoh07/building-an-ai-powered-test-automation-tool-in-a-hackathon-d59ab86aae5b": "2026-12-07",
+    "medium.com/@krishpavulur/40-tests-failed-overnight-group-them-by-reason-before-you-read-one-d558e42b9664": "2026-12-07",
+    "medium.com/@karthikawaiting/playwright-cli-vs-playwright-mcp-which-one-should-your-ai-agent-use-9bf5e5d55de6": "2026-12-07",
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-13-using-ai-as-a-sparring-partner-for-exploratory-testing-0bca14f5cf2f": "2026-12-07",
+    "biswasarpita.medium.com/playwright-timeouts-explained-a-complete-guide-to-managing-test-action-and-navigation-timeouts-c2143d2cc08b": "2026-12-07"
   }
 }
