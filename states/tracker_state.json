@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:53:48.927908+09:00",
+  "updated": "2026-12-08T14:58:02.859461+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4081,6 +4081,34 @@
     "medium.com/@krishpavulur/40-tests-failed-overnight-group-them-by-reason-before-you-read-one-d558e42b9664": "2026-12-07",
     "medium.com/@karthikawaiting/playwright-cli-vs-playwright-mcp-which-one-should-your-ai-agent-use-9bf5e5d55de6": "2026-12-07",
     "medium.com/@moshiur.sqa71/ai-in-sqa-part-13-using-ai-as-a-sparring-partner-for-exploratory-testing-0bca14f5cf2f": "2026-12-07",
-    "biswasarpita.medium.com/playwright-timeouts-explained-a-complete-guide-to-managing-test-action-and-navigation-timeouts-c2143d2cc08b": "2026-12-07"
+    "biswasarpita.medium.com/playwright-timeouts-explained-a-complete-guide-to-managing-test-action-and-navigation-timeouts-c2143d2cc08b": "2026-12-07",
+    "aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio": "2026-12-08",
+    "medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e": "2026-12-08",
+    "aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache": "2026-12-08",
+    "engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation": "2026-12-08",
+    "netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d": "2026-12-08",
+    "engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta": "2026-12-08",
+    "blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": "2026-12-08",
+    "aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway": "2026-12-08",
+    "dev.to/hackboxvicky/the-list-was-filtered-the-export-wasnt-3775": "2026-12-08",
+    "dev.to/driftstack/how-to-test-iphone-safari-on-windows-in-2026-three-options-17m9": "2026-12-08",
+    "dev.to/junchenchen/how-to-run-offline-visual-pdf-regression-tests-in-ci-jasperreports-itext-weasyprint-34j4": "2026-12-08",
+    "dev.to/fullstackschool/test-your-xano-backend-in-github-actions-with-no-account-or-secrets-m4b": "2026-12-08",
+    "dev.to/oliviachen7/fastapi-reintentos-honestos-para-emails-de-prueba-36aj": "2026-12-08",
+    "dev.to/gamepadtesterapp/debugging-controller-drift-in-the-browser-before-you-blame-the-game-1pcd": "2026-12-08",
+    "dev.to/ilya_mozerov_867dbdd91feb/the-key-looked-recorded-nothing-read-it-3j35": "2026-12-08",
+    "dev.to/nanchuangresearch/check-whether-your-claimed-edits-survived-the-final-revision-d69": "2026-12-08",
+    "dev.to/fullstackschool/tenant-isolation-testing-the-two-checks-every-multi-tenant-api-needs-1blf": "2026-12-08",
+    "dev.to/toolbit_ai/ai-agent-evaluation-what-googles-5-day-intensive-covers-2o8d": "2026-12-08",
+    "dev.to/yunseokseo/your-agent-got-better-on-average-and-broke-the-refund-case-a-regression-harness-for-llm-agents-3llc": "2026-12-08",
+    "dev.to/testers_hub_c12fc7ee590d1/why-emulators-miss-android-bugs-real-device-testing-explained-3h8g": "2026-12-08",
+    "dev.to/silviutech/playwright-email-fixtures-assert-the-lease-2bdb": "2026-12-08",
+    "dev.to/nikolay_chernev_a67479931/where-ai-earns-its-place-in-testing-and-where-it-quietly-doesnt-38e3": "2026-12-08",
+    "dev.to/silviutech/playwright-email-tests-keep-retries-honest-3mnh": "2026-12-08",
+    "medium.com/@guler.gok/ai%C4%B1n-g%C3%B6z%C3%BCnden-ka%C3%A7an-s%C4%B1n%C4%B1r-de%C4%9Ferler-06f04a365c17": "2026-12-08",
+    "coastalsevenconsulting.medium.com/qa-in-ai-powered-products-when-the-code-is-right-and-the-system-is-still-wrong-5a5b005bbe8d": "2026-12-08",
+    "medium.com/@roshan.justacademy/the-honest-2027-guide-to-qa-testing-manual-skills-automation-api-checks-and-ai-7a3d9b9b130c": "2026-12-08",
+    "prantakunduqa.medium.com/testing-stored-procedures-triggers-and-constraints-in-high-volume-core-banking-cdc1dac631fc": "2026-12-08",
+    "medium.com/@madyatma/ai-test-automation-requirement-vs-approved-test-cases-0a656347c2e7": "2026-12-08"
   }
 }
