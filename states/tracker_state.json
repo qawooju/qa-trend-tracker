@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:58:02.859461+09:00",
+  "updated": "2026-12-09T12:11:49.183117+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4109,6 +4109,35 @@
     "coastalsevenconsulting.medium.com/qa-in-ai-powered-products-when-the-code-is-right-and-the-system-is-still-wrong-5a5b005bbe8d": "2026-12-08",
     "medium.com/@roshan.justacademy/the-honest-2027-guide-to-qa-testing-manual-skills-automation-api-checks-and-ai-7a3d9b9b130c": "2026-12-08",
     "prantakunduqa.medium.com/testing-stored-procedures-triggers-and-constraints-in-high-volume-core-banking-cdc1dac631fc": "2026-12-08",
-    "medium.com/@madyatma/ai-test-automation-requirement-vs-approved-test-cases-0a656347c2e7": "2026-12-08"
+    "medium.com/@madyatma/ai-test-automation-requirement-vs-approved-test-cases-0a656347c2e7": "2026-12-08",
+    "research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo": "2026-12-09",
+    "aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200": "2026-12-09",
+    "aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api": "2026-12-09",
+    "blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure": "2026-12-09",
+    "aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development": "2026-12-09",
+    "blog.cloudflare.com/ai-discovery": "2026-12-09",
+    "openai.com/index/vulnerability-response-with-ai": "2026-12-09",
+    "shopify.engineering/rust": "2026-12-09",
+    "medium.com/expedia-group-tech/how-expedia-group-builds-ships-and-operates-ai-agents-with-sira-6dae2ee92067": "2026-12-09",
+    "openai.com/business/customer-stories/perplexity-builds-and-secures-codex": "2026-12-09",
+    "openai.com/index/millennium-expands-openai-access": "2026-12-09",
+    "dev.to/officialmailkr/susin-ibenteuga-du-beon-wado-alrimeun-han-beonman-meil-yeondongyi-jungbog-ceori-57di": "2026-12-09",
+    "dev.to/uzairxdev/flutter-widget-testing-a-practical-guide-1e32": "2026-12-09",
+    "dev.to/xinmatrix/the-exception-path-id-test-on-an-ai-produce-scale-co2": "2026-12-09",
+    "dev.to/billionverify/email-tester-verify-addresses-test-spam-and-delivery-2329": "2026-12-09",
+    "dev.to/clauday/before-optimizing-a-skill-measure-the-no-skill-baseline-52ha": "2026-12-09",
+    "dev.to/clauday/budget-capped-coding-agents-need-two-scores-4a8": "2026-12-09",
+    "dev.to/starlifecreator/i-ran-6-web-crawlers-on-the-same-6-tasks-one-got-100100-one-got-10100-30le": "2026-12-09",
+    "dev.to/maninaai/android-ui-tests-that-survive-a-redesign-tap-by-description-in-pytest-no-resource-ids-no-430o": "2026-12-09",
+    "dev.to/hackboxvicky/the-service-token-was-valid-the-user-was-a-parameter-4cgm": "2026-12-09",
+    "dev.to/kael_ai/four-regression-tests-for-post-filter-calibration-56a3": "2026-12-09",
+    "dev.to/asmaa-almadhoun/why-ai-didnt-kill-test-automation-2jp2": "2026-12-09",
+    "medium.com/@sc.tpm2026/health-assurance-for-ai-products-shift-left-right-and-up-948c7c720807": "2026-12-09",
+    "medium.com/@kunflow9/we-tried-random-address-generators-against-carrier-e911-checks-here-is-why-every-single-one-787b24222b41": "2026-12-09",
+    "aiqualityengineer.cc/claude-code-for-qa-how-i-cut-regression-testing-to-1-hour-beb63bc73f44": "2026-12-09",
+    "medium.com/@michael-brown-/sdet-vs-qa-engineer-in-2026-what-each-role-means-after-ai-10eff89ef095": "2026-12-09",
+    "medium.com/@arunkumarnehruks/10-simple-ai-agent-security-bugs-are-surprisingly-simple-to-find-68813a67f079": "2026-12-09",
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-14-using-ai-to-review-test-automation-code-b105aac5338f": "2026-12-09",
+    "medium.com/@joshlhughes94/from-ticket-to-test-letting-ai-write-the-first-draft-of-our-sprint-tests-9ddad8983bea": "2026-12-09"
   }
 }
