@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:52:06.449215+09:00",
+  "updated": "2026-12-12T18:09:06.056944+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4207,6 +4207,34 @@
     "medium.com/@moshiur.sqa71/testing-file-uploads-and-downloads-in-playwright-without-flaky-waits-8490b83d6501": "2026-12-11",
     "medium.com/@nirawit.mail/test-script-failed-%E0%B9%80%E0%B8%A2%E0%B8%AD%E0%B8%B0%E0%B8%88%E0%B8%99%E0%B8%94%E0%B8%B9%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%97%E0%B8%B1%E0%B8%99-%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B8%97%E0%B8%B3-ai-%E0%B8%A1%E0%B8%B2%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%84%E0%B8%B1%E0%B8%94%E0%B9%81%E0%B8%A2%E0%B8%81%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%84%E0%B8%99-1352f998d349": "2026-12-11",
     "medium.com/@NirajsubediQA/why-im-starting-to-love-argent-mcp-bringing-ai-agents-closer-to-real-mobile-testing-1a1e640601b0": "2026-12-11",
-    "medium.com/@shubhraaanthony0999/copilot-powered-test-automation-what-to-expect-at-the-test-tribe-huddle-on-22-december-fd7743a0d58b": "2026-12-11"
+    "medium.com/@shubhraaanthony0999/copilot-powered-test-automation-what-to-expect-at-the-test-tribe-huddle-on-22-december-fd7743a0d58b": "2026-12-11",
+    "medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4": "2026-12-12",
+    "openai.com/index/introducing-gpt-6-3-astra": "2026-12-12",
+    "netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1": "2026-12-12",
+    "research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings": "2026-12-12",
+    "aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview": "2026-12-12",
+    "blog.cloudflare.com/pq-your-domain": "2026-12-12",
+    "blog.cloudflare.com/open-sourcing-infire": "2026-12-12",
+    "openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-12",
+    "dev.to/khizer_rashid_1ed436b121f/testing-signup-flows-with-disposable-inboxes-late-codes-attachments-and-magic-links-lk8": "2026-12-12",
+    "dev.to/omer_hochman/our-success-rate-said-100-one-of-the-answers-was-quietly-wrong-2oe9": "2026-12-12",
+    "dev.to/galagent/the-paste-didnt-count-three-android-automation-failures-that-cost-me-a-day-2nc": "2026-12-12",
+    "dev.to/gautam_bbae912a3b2f99d458/bharatpe-ashneer-grover-his-role-success-and-exit-from-bharatpe-4g43": "2026-12-12",
+    "dev.to/promptmaster/your-agent-eval-doesnt-need-an-llm-judge-yet-four-plain-code-checks-2eg0": "2026-12-12",
+    "dev.to/ilya_mozerov_867dbdd91feb/a-subshell-runs-its-own-exit-trap-bssh-ran-none-and-kept-the-wrong-status-mip": "2026-12-12",
+    "dev.to/river_jiang_670cccce7d97d/i-removed-15025-bytes-from-a-jpeg-without-changing-a-single-pixel-40nj": "2026-12-12",
+    "dev.to/nunenuh/i-built-a-rust-client-for-garmin-connect-and-its-delete-said-yes-but-did-nothing-4al": "2026-12-12",
+    "dev.to/chirpyest_999a83e836d5ef1/show-dev-meiguodz-mock-addresses-and-test-identities-for-qa-multi-country-1j3l": "2026-12-12",
+    "dev.to/moozechen/our-llm-gateway-overstated-input-tokens-by-44-on-a-streaming-test-597f": "2026-12-12",
+    "dev.to/binothehencode10/how-to-test-email-templates-and-notifications-with-fake-data-without-spamming-real-inboxes-4pdj": "2026-12-12",
+    "dev.to/quickinbox/test-email-addresses-for-developers-and-qa-2dol": "2026-12-12",
+    "dev.to/shubhra_anthony_7fedcc04a/beyond-test-generation-making-github-copilot-a-real-part-of-your-qe-workflow-37bd": "2026-12-12",
+    "naodeng.medium.com/a-daily-qa-loop-with-awesome-qa-skills-plan-test-report-bed75cbc2413": "2026-12-12",
+    "medium.com/@sandbhor.manish/ai-didnt-take-my-testing-job-it-took-the-boring-parts-of-it-02b04fa2f050": "2026-12-12",
+    "medium.com/@venkatprasadvadla/ai-in-quality-engineering-why-qe-is-replacing-qa-in-2027-d4d6c6ef1b22": "2026-12-12",
+    "medium.com/@rudrasurti98/tests-that-pass-alone-and-fail-in-parallel-usually-share-data-302088bc0885": "2026-12-12",
+    "medium.com/@dorangao/how-devin-takes-an-llm-beyond-writing-tests-0d0efab721e6": "2026-12-12",
+    "kishor-munot.medium.com/latest-playwright-autowaiting-mechanism-92d0a95939e9": "2026-12-12",
+    "medium.com/@gunjanugale99/ai-didnt-fix-bad-automation-it-made-it-cheaper-to-produce-4b05c261c78f": "2026-12-12"
   }
 }
