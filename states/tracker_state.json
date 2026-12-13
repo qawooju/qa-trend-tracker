@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:09:06.056944+09:00",
+  "updated": "2026-12-13T16:18:47.230943+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4235,6 +4235,23 @@
     "medium.com/@rudrasurti98/tests-that-pass-alone-and-fail-in-parallel-usually-share-data-302088bc0885": "2026-12-12",
     "medium.com/@dorangao/how-devin-takes-an-llm-beyond-writing-tests-0d0efab721e6": "2026-12-12",
     "kishor-munot.medium.com/latest-playwright-autowaiting-mechanism-92d0a95939e9": "2026-12-12",
-    "medium.com/@gunjanugale99/ai-didnt-fix-bad-automation-it-made-it-cheaper-to-produce-4b05c261c78f": "2026-12-12"
+    "medium.com/@gunjanugale99/ai-didnt-fix-bad-automation-it-made-it-cheaper-to-produce-4b05c261c78f": "2026-12-12",
+    "dev.to/mayatang/how-do-you-test-a-travel-agent-without-waiting-forty-days-n66": "2026-12-13",
+    "dev.to/datacpp_8185/one-missing-attribute-two-verdicts-a-trace-gate-audit-11i0": "2026-12-13",
+    "dev.to/github_7727/a-claim-ledger-for-codex-exec-documentation-drafts-50ec": "2026-12-13",
+    "dev.to/byteio_3726/a-subquery-container-line-alone-is-not-an-access-path-regression-40ok": "2026-12-13",
+    "dev.to/codepro_3283/codex-exec-in-ci-choose-the-output-mode-before-you-write-the-extractor-33g2": "2026-12-13",
+    "dev.to/ilya_mozerov_867dbdd91feb/the-set-o-listing-that-looked-right-and-compared-wrong-3gge": "2026-12-13",
+    "dev.to/gitgo_1900/workshop-vocabulary-diff-rare-categories-75-min-2h7p": "2026-12-13",
+    "dev.to/autocatsol/require-handed-back-the-same-object-twice-what-delete-on-the-cache-reloads-and-what-it-leaves-5b7n": "2026-12-13",
+    "dev.to/rajiviyer112/a-two-minute-qmswrapper-demo-can-reveal-more-than-a-polished-qms-sales-deck-396d": "2026-12-13",
+    "dev.to/devlab_1905/the-fold-shift-table-where-you-fit-a-scaler-inside-cross-validation-393k": "2026-12-13",
+    "dev.to/qaurlreview/bahamasaircom-46-a-lacuna-rotulos-de-formulario-48e5": "2026-12-13",
+    "dev.to/silviutech/playwright-email-tests-prove-the-right-inbox-2p92": "2026-12-13",
+    "medium.com/wingarc/ai%E3%81%A7-%E4%BA%BA%E3%81%AB%E9%A0%BC%E3%81%BE%E3%81%AA%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F-%E3%83%AF%E3%82%AF%E3%83%AF%E3%82%AF%E3%81%A8-%E7%BD%AA%E6%82%AA%E6%84%9F%E3%81%A8-%E5%B0%91%E3%81%97%E3%81%AE%E5%AF%82%E3%81%97%E3%81%95-3beb098b2098": "2026-12-13",
+    "medium.com/@coding-creed-technologies/why-testing-changed-when-code-became-cheap-web-desktop-and-rogue-ai-agents-70c30cda8e8b": "2026-12-13",
+    "levelup.gitconnected.com/automated-testing-in-banking-dont-be-scared-of-ai-written-tests-b4129d2d4ed7": "2026-12-13",
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-17-using-ai-to-speed-up-api-test-creation-from-openapi-specs-8dcaded95fa8": "2026-12-13",
+    "medium.com/codex/ai-is-increasing-qa-workload-the-hidden-cost-of-ai-powered-testing-36abd763a656": "2026-12-13"
   }
 }
