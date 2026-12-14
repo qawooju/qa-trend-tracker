@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T16:18:47.230943+09:00",
+  "updated": "2026-12-14T16:22:27.470134+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4252,6 +4252,23 @@
     "medium.com/@coding-creed-technologies/why-testing-changed-when-code-became-cheap-web-desktop-and-rogue-ai-agents-70c30cda8e8b": "2026-12-13",
     "levelup.gitconnected.com/automated-testing-in-banking-dont-be-scared-of-ai-written-tests-b4129d2d4ed7": "2026-12-13",
     "medium.com/@moshiur.sqa71/ai-in-sqa-part-17-using-ai-to-speed-up-api-test-creation-from-openapi-specs-8dcaded95fa8": "2026-12-13",
-    "medium.com/codex/ai-is-increasing-qa-workload-the-hidden-cost-of-ai-powered-testing-36abd763a656": "2026-12-13"
+    "medium.com/codex/ai-is-increasing-qa-workload-the-hidden-cost-of-ai-powered-testing-36abd763a656": "2026-12-13",
+    "dev.to/applab_743/counting-decision-flips-a-50-minute-leak-spike-cp6": "2026-12-14",
+    "dev.to/worksonmypcstudio/a-mute-test-for-gameplay-clips-can-you-spot-the-wrong-tank-49dg": "2026-12-14",
+    "dev.to/storypass/7-fintech-test-cases-that-catch-the-bugs-that-cost-real-money-5bp2": "2026-12-14",
+    "dev.to/hackgo_6978/insertion-is-not-a-local-edit-an-address-shift-test-for-doubao-work-2fi7": "2026-12-14",
+    "dev.to/routerbase_com/test-the-json-your-client-actually-sends-433d": "2026-12-14",
+    "dev.to/devx_6522/ordering-is-not-membership-a-one-page-contract-for-limitoffset-handoffs-2cc9": "2026-12-14",
+    "dev.to/devio_4040/the-take-home-where-the-batch-decides-the-score-2h58": "2026-12-14",
+    "dev.to/julesrobineau/in-go-role-matched-role-jsonv2-ends-that-test-your-handlers-5h3g": "2026-12-14",
+    "dev.to/intelligencex_1/how-to-block-meta-pixel-before-user-consent-a-developers-guide-with-consentx-gjl": "2026-12-14",
+    "dev.to/thedoctorau/keep-window-priority-explicit-when-comparing-options-3e1p": "2026-12-14",
+    "dev.to/nikolay_chernev_a67479931/self-healing-test-automation-what-it-really-does-and-when-it-lies-to-you-1md": "2026-12-14",
+    "dev.to/binothehencode10/how-to-test-username-rules-and-availability-without-real-accounts-21aa": "2026-12-14",
+    "medium.com/@marinacruzjordao/19-months-later-i-predicted-the-rise-of-the-quality-architect-is-that-what-ai-is-creating-3baa7195cc9b": "2026-12-14",
+    "hackernews.medium.com/how-testers-can-use-ai-to-write-test-cases-a-practical-framework-b954548a1821": "2026-12-14",
+    "medium.com/@praneethgamage5/how-the-performance-team-uses-ai-to-improve-daily-performance-engineering-work-at-pickme-f4431574d418": "2026-12-14",
+    "medium.com/@weber.st.michael/how-to-migrate-from-testrail-without-losing-data-or-slowing-down-qa-291e3a9e9174": "2026-12-14",
+    "medium.com/@sha.jamdar/ai-test-agents-can-generate-tests-but-can-they-understand-test-quality-a9591becb7f3": "2026-12-14"
   }
 }
