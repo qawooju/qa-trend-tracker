@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:21:33.119003+09:00",
+  "updated": "2026-12-17T08:44:39.025633+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4332,6 +4332,34 @@
     "mykeralduxin.medium.com/how-to-test-ai-models-a-practical-checklist-e4a757c26751": "2026-12-16",
     "vera-kaka.medium.com/the-15-best-ai-testing-tools-in-2027-1af9dddb650a": "2026-12-16",
     "medium.com/@madhangovindd/why-testers-will-become-more-important-in-the-ai-native-development-era-fe695fef3ac4": "2026-12-16",
-    "medium.com/@sahanamahadev98/from-tester-to-test-director-what-i-learned-making-real-prs-with-an-ai-agent-d5ab3db2dfe4": "2026-12-16"
+    "medium.com/@sahanamahadev98/from-tester-to-test-director-what-i-learned-making-real-prs-with-an-ai-agent-d5ab3db2dfe4": "2026-12-16",
+    "research.google/blog/building-planetary-resilience-against-disease-outbreaks": "2026-12-17",
+    "aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs": "2026-12-17",
+    "aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock": "2026-12-17",
+    "blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective": "2026-12-17",
+    "aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms": "2026-12-17",
+    "blog.cloudflare.com/radar-2026-year-in-review": "2026-12-17",
+    "blog.cloudflare.com/oidc-workers-bindings": "2026-12-17",
+    "blog.cloudflare.com/crawler-waste-freshness": "2026-12-17",
+    "openai.com/business/customer-stories/deutsche-telekom-iaw": "2026-12-17",
+    "openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-17",
+    "dev.to/zkasuran/how-we-built-123-evaluation-datasets-with-qwen-4-max-and-glm-54-3eni": "2026-12-17",
+    "dev.to/eu_ti_f127c5b5d7535b7174f/our-tool-said-nothing-to-do-it-would-have-said-that-forever-436j": "2026-12-17",
+    "dev.to/ochagstudio/boundary-tests-for-a-status-label-where-ok-warn-danger-and-breach-flip-2f0k": "2026-12-17",
+    "dev.to/conorbronsdon/how-short-ship-cycles-show-an-ai-app-works-477j": "2026-12-17",
+    "dev.to/mrdapperx/a-failure-first-email-test-harness-4nm1": "2026-12-17",
+    "dev.to/fullstackschool/how-to-reset-the-database-between-tests-with-testcontainers-2pm0": "2026-12-17",
+    "dev.to/ipsitapp8/three-checks-failed-before-i-changed-anything-hn3": "2026-12-17",
+    "dev.to/shikiyusuke/i-could-import-a-file-that-wasnt-in-my-npm-tarball-595f": "2026-12-17",
+    "dev.to/bartekczyz/moving-your-storybook-visual-tests-off-lost-pixel-1m9l": "2026-12-17",
+    "dev.to/tntetsu/running-todays-go-tools-on-my-14-year-old-go-code-go-vet-staticcheck-go-fix-and-race-45m7": "2026-12-17",
+    "dev.to/promptqa/your-ai-wrote-40-tests-how-many-can-fail-b8a": "2026-12-17",
+    "dev.to/jeremsix/claude-missed-one-bug-codex-missed-two-my-safety-gate-trusted-both-25mo": "2026-12-17",
+    "dev.to/halynakrokhtiak/what-i-learned-testing-an-llm-chatbot-5-lessons-for-qa-engineers-1hod": "2026-12-17",
+    "medium.com/@danilopolicarpo14/qa-ainda-%C3%A9-visto-como-um-ca%C3%A7ador-de-bugs-ac1406939978": "2026-12-17",
+    "medium.com/@nawanjana.j/ai-ml-llms-are-we-really-understanding-the-difference-f754f8d0bfd2": "2026-12-17",
+    "medium.com/@janvimahajan337/automate-ui-testing-with-playwright-and-claude-from-test-to-report-in-10-minutes-a02acb8f877e": "2026-12-17",
+    "medium.com/@aysecuskunn/ai-evaluation-otomasyonunu-kurmak-geleneksel-test-otomasyonundan-farkl%C4%B1-bir-deneyim-014a932be276": "2026-12-17",
+    "medium.com/@victoriaumoh07/the-engineering-challenges-behind-ai-powered-test-automation-f94a965aeb2b": "2026-12-17"
   }
 }
