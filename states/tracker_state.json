@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:46:09.274101+09:00",
+  "updated": "2026-12-19T06:34:14.149687+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4390,6 +4390,34 @@
     "mykeralduxin.medium.com/self-healing-test-automation-does-it-actually-work-1a48af6f88b2": "2026-12-18",
     "medium.com/@NirajsubediQA/claude-code-argent-mcp-ai-can-finally-get-its-hands-on-a-real-mobile-device-df1bf7fdd9a0": "2026-12-18",
     "medium.com/wingarc/qa%E6%9C%AA%E7%B5%8C%E9%A8%93%E3%81%AE26%E5%8D%92%E3%81%8C%E9%85%8D%E5%B1%9E2%E3%83%B6%E6%9C%88%E3%81%A7%E6%B0%97%E3%81%A5%E3%81%84%E3%81%9F-ai%E3%81%AE%E6%80%96%E3%81%95%E3%81%A8-%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E3%81%AE%E4%B8%80%E6%AD%A9-64a878d2e7d2": "2026-12-18",
-    "bismabhundi.medium.com/ai-test-oracles-how-to-test-software-when-there-is-no-single-correct-expected-result-8aa0c542b86f": "2026-12-18"
+    "bismabhundi.medium.com/ai-test-oracles-how-to-test-software-when-there-is-no-single-correct-expected-result-8aa0c542b86f": "2026-12-18",
+    "research.google/blog/mathematical-proof-discovery-with-gemini": "2026-12-19",
+    "aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock": "2026-12-19",
+    "aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations": "2026-12-19",
+    "aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore": "2026-12-19",
+    "research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": "2026-12-19",
+    "blog.cloudflare.com/bgp-during-rpki-outage": "2026-12-19",
+    "blog.github.com/security/adding-custom-codeql-queries-to-code-scanning": "2026-12-19",
+    "openai.com/index/human-oversight-of-ai-research": "2026-12-19",
+    "openai.com/index/how-we-built-intelligent-ui": "2026-12-19",
+    "openai.com/index/introducing-gpt-live-1-2": "2026-12-19",
+    "blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day": "2026-12-19",
+    "dev.to/scaleandleafpress/why-two-lines-of-mom-come-up-three-ms-short-32m7": "2026-12-19",
+    "dev.to/andrewavery7/ive-run-19-judged-evaluations-of-the-ai-that-answers-questions-about-my-resume-heres-what-they-59e0": "2026-12-19",
+    "dev.to/kipri_assistent/february-29-in-icalendar-same-dates-different-alarms-3ico": "2026-12-19",
+    "dev.to/robust_true_try/the-leaderboard-score-that-picked-the-wrong-model-159i": "2026-12-19",
+    "dev.to/gabrielanhaia/fastapis-full-stack-template-has-a-crudpy-your-business-rules-will-end-up-there-69d": "2026-12-19",
+    "dev.to/jonasfilhodev/my-verifier-read-a-local-copy-while-the-published-site-had-moved-on-1n4a": "2026-12-19",
+    "dev.to/yashveershukla/hardening-spring-mvc-json-validators-against-null-payloads-and-classcastexceptions-openelis-global-2na3": "2026-12-19",
+    "dev.to/juegostudiosofficial/load-testing-a-game-backend-for-an-ipl-night-traffic-spike-a-practical-k6-checklist-4p88": "2026-12-19",
+    "dev.to/mspg1456/every-failure-should-count-reliable-package-generation-in-gitlab-with-go-defer-3a9a": "2026-12-19",
+    "dev.to/hannahdev56/saas-emails-de-prueba-con-contexto-util-2n7c": "2026-12-19",
+    "dev.to/hirecheck/why-i-stopped-letting-llms-generate-coding-interview-starter-repos-and-built-14-test-verified-26hh": "2026-12-19",
+    "dev.to/oleksoleks07/playwright-tests-pass-alone-why-do-they-fail-in-parallel-32hc": "2026-12-19",
+    "medium.com/@officialnimi/quota-anxiety-solved-how-i-got-two-ai-coding-tools-to-work-as-one-team-74b19b51fc96": "2026-12-19",
+    "medium.com/@daniel.dahlin/how-building-an-ai-powered-qa-pipeline-led-to-a-1-amazon-new-release-60b37bc0bf75": "2026-12-19",
+    "bismabhundi.medium.com/the-death-of-fixed-waits-event-driven-synchronization-in-modern-automation-c2a785066d33": "2026-12-19",
+    "ekkisyam23.medium.com/i-triaged-100-multimodal-ci-failures-in-2-3-e2ed0e8766ea": "2026-12-19",
+    "medium.com/@weber.st.michael/choosing-a-javascript-testing-framework-in-2027-unit-runners-browser-e2e-and-ai-assisted-qa-8124d89724d0": "2026-12-19"
   }
 }
