@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:34:14.149687+09:00",
+  "updated": "2026-12-20T05:51:18.004495+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4418,6 +4418,27 @@
     "medium.com/@daniel.dahlin/how-building-an-ai-powered-qa-pipeline-led-to-a-1-amazon-new-release-60b37bc0bf75": "2026-12-19",
     "bismabhundi.medium.com/the-death-of-fixed-waits-event-driven-synchronization-in-modern-automation-c2a785066d33": "2026-12-19",
     "ekkisyam23.medium.com/i-triaged-100-multimodal-ci-failures-in-2-3-e2ed0e8766ea": "2026-12-19",
-    "medium.com/@weber.st.michael/choosing-a-javascript-testing-framework-in-2027-unit-runners-browser-e2e-and-ai-assisted-qa-8124d89724d0": "2026-12-19"
+    "medium.com/@weber.st.michael/choosing-a-javascript-testing-framework-in-2027-unit-runners-browser-e2e-and-ai-assisted-qa-8124d89724d0": "2026-12-19",
+    "netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4": "2026-12-20",
+    "research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk": "2026-12-20",
+    "dev.to/talha_ramzan_3878156fea8c/my-template-had-earnings-but-zero-active-projects-a-15-minute-new-user-test-found-why-1j11": "2026-12-20",
+    "dev.to/t26marketdesk/testing-order-retries-and-approval-latency-in-agent-based-trading-47p9": "2026-12-20",
+    "dev.to/ilya_mozerov_867dbdd91feb/a-sampled-reply-that-never-came-back-a-finest-tunes-stall-that-first-looked-like-our-code-and-was-b4g": "2026-12-20",
+    "dev.to/jasonmills94/dockerized-email-fixtures-need-a-ci-boundary-2i6n": "2026-12-20",
+    "dev.to/datago_7777/validate-ai-cost-summaries-required-fields-then-amount-policy-52b2": "2026-12-20",
+    "dev.to/stas_s/i-tested-a-billing-function-then-i-proved-it-rust-vs-rattle-447": "2026-12-20",
+    "dev.to/marcusykim/stop-storing-the-key-trade-it-at-runtime-275j": "2026-12-20",
+    "dev.to/roshawn_franklin/when-x-is-an-example-and-topic-is-a-form-field-2gj8": "2026-12-20",
+    "dev.to/netbka/both-test-runs-passed-which-commit-did-my-worker-test-23nm": "2026-12-20",
+    "dev.to/shubham_raghav_4f445f4939/i-let-ai-agents-create-ad-campaigns-the-scariest-bug-was-a-missing-status-field-1n2i": "2026-12-20",
+    "dev.to/eu_ti_f127c5b5d7535b7174f/the-better-we-maintained-these-docs-the-more-wrong-one-field-became-21k9": "2026-12-20",
+    "dev.to/riona_he_211b12cf8ae69e74/lorem-ipsum-shipped-to-production-finding-placeholder-text-your-ai-builder-left-behind-2k4j": "2026-12-20",
+    "dev.to/baekon/we-reviewed-484-ai-built-apps-here-are-the-5-boring-things-that-broke-live-gkb": "2026-12-20",
+    "dev.to/qalaburlreview/airarabiacom-32-die-lucke-noindex-355k": "2026-12-20",
+    "medium.com/eu-engineers/your-ai-wrote-200-playwright-tests-how-many-can-actually-fail-d063b093c9ce": "2026-12-20",
+    "aiqualityengineer.cc/dont-test-the-ai-test-everything-around-it-ff7b7b200370": "2026-12-20",
+    "medium.com/@kolodych1/how-i-use-claude-to-test-a-site-before-launch-and-where-i-still-dont-trust-it-3951916618b0": "2026-12-20",
+    "medium.com/@brolly-academy/playwright-live-projects-how-to-debug-a-failed-checkout-test-5dd449c1880d": "2026-12-20",
+    "qaautomationtherapy.medium.com/human-in-the-loop-vs-human-on-the-loop-finding-the-right-balance-in-autonomous-testing-efa86e24b890": "2026-12-20"
   }
 }
