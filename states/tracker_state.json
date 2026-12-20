@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:51:18.004495+09:00",
+  "updated": "2026-12-21T06:03:51.874494+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4439,6 +4439,24 @@
     "aiqualityengineer.cc/dont-test-the-ai-test-everything-around-it-ff7b7b200370": "2026-12-20",
     "medium.com/@kolodych1/how-i-use-claude-to-test-a-site-before-launch-and-where-i-still-dont-trust-it-3951916618b0": "2026-12-20",
     "medium.com/@brolly-academy/playwright-live-projects-how-to-debug-a-failed-checkout-test-5dd449c1880d": "2026-12-20",
-    "qaautomationtherapy.medium.com/human-in-the-loop-vs-human-on-the-loop-finding-the-right-balance-in-autonomous-testing-efa86e24b890": "2026-12-20"
+    "qaautomationtherapy.medium.com/human-in-the-loop-vs-human-on-the-loop-finding-the-right-balance-in-autonomous-testing-efa86e24b890": "2026-12-20",
+    "dev.to/eu_ti_f127c5b5d7535b7174f/a-subtraction-is-not-a-proof-the-check-that-counted-instead-of-looking-34ng": "2026-12-21",
+    "dev.to/resatkvc/i-built-a-tool-that-finds-the-tests-your-team-never-wrote-4532": "2026-12-21",
+    "dev.to/umangcirvix/what-makes-an-ai-code-review-finding-worth-acting-on-1ond": "2026-12-21",
+    "dev.to/pulxon/what-automated-accessibility-checkers-miss-and-a-20-minute-manual-test-to-cover-it-47fo": "2026-12-21",
+    "dev.to/meltflex/blind-style-labels-scoring-64-ai-room-renders-with-majority-voting-in-python-2c75": "2026-12-21",
+    "dev.to/iictp/how-to-evaluate-an-llm-application-evals-hallucination-tests-guardrails-1j8h": "2026-12-21",
+    "dev.to/mrdapperx/a-retry-budget-for-email-fixtures-in-ci-5h75": "2026-12-21",
+    "dev.to/dongfutong/fixing-an-off-by-one-inventory-bug-with-12-boundary-tests-verification-report-in-52s-via-bfbtcode-4mol": "2026-12-21",
+    "dev.to/techdraw/grading-ai-written-freecad-scripts-at-01-volume-inertia-and-a-tight-bounding-box-473n": "2026-12-21",
+    "dev.to/yonto/small-seams-tricks-for-expectactual-and-for-keeping-platform-code-thin-in-kotlin-multiplatform-477i": "2026-12-21",
+    "dev.to/maksim_pulseai/should-a-second-ai-check-the-first-ones-work-results-of-a-small-experiment-55n9": "2026-12-21",
+    "dev.to/qalaburlreview/airbnbcomco-63-lecart-une-concentration-cachee-44j8": "2026-12-21",
+    "dev.to/usifz/my-test-data-generator-failed-its-own-checks-three-times-j45": "2026-12-21",
+    "medium.com/@arghajitsingha47/your-test-reports-can-now-predict-the-future-and-talk-to-your-ai-agent-arghajit-singha-26a228bc6174": "2026-12-21",
+    "medium.com/@amrutalohabare/my-token-test-passed-at-19-and-failed-at-20-c4b707861001": "2026-12-21",
+    "medium.com/@hollisdavid536/how-can-i-learn-playwright-with-typescript-and-ai-tools-6906c0b340c8": "2026-12-21",
+    "courtneyzhan.medium.com/tip-use-chatgpt-to-convert-test-steps-from-one-e2e-test-automation-framework-or-language-to-f2b5535719ae": "2026-12-21",
+    "umairqa.medium.com/claude-can-drive-the-browser-now-heres-how-i-d-use-it-as-a-tester-631827c2937d": "2026-12-21"
   }
 }
