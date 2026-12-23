@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:43:10.532924+09:00",
+  "updated": "2026-12-24T07:33:03.594715+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4520,6 +4520,34 @@
     "medium.com/@himanshu.pant_10443/how-to-test-every-pull-request-with-ai-connecting-your-github-repo-to-defectly-ai-99e181f13457": "2026-12-23",
     "medium.com/@vikasvivaan/how-one-deleted-hplc-file-halts-us-exports-usfda-form-483-21-cfr-part-11-alcoa-explained-ccd3afec751c": "2026-12-23",
     "medium.com/@omar-chouikh/does-cucumber-still-make-sense-when-an-ai-agent-writes-your-tests-c8610933eeb6": "2026-12-23",
-    "medium.com/@ArpitChoubey9/beyond-single-ai-agents-how-multi-agent-systems-are-building-the-future-of-intelligent-software-b388104fda0b": "2026-12-23"
+    "medium.com/@ArpitChoubey9/beyond-single-ai-agents-how-multi-agent-systems-are-building-the-future-of-intelligent-software-b388104fda0b": "2026-12-23",
+    "medium.com/daangn/why-isnt-our-domain-resolving-building-dns-and-rdap-monitoring-at-karrot-65cbe4e46db2": "2026-12-24",
+    "aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai": "2026-12-24",
+    "blog.cloudflare.com/tepd-disaggregation": "2026-12-24",
+    "aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration": "2026-12-24",
+    "dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp": "2026-12-24",
+    "research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures": "2026-12-24",
+    "openai.com/index/animating-worlds": "2026-12-24",
+    "aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai": "2026-12-24",
+    "dev.to/placeglint/a-small-python-script-that-tells-us-which-facts-on-our-travel-site-are-about-to-expire-46fi": "2026-12-24",
+    "dev.to/ilya_mozerov_867dbdd91feb/a-benchmark-row-was-marked-verified-with-no-passing-run-behind-it-15cn": "2026-12-24",
+    "dev.to/aainhhc222/the-claw-verifier-kit-four-openclaw-skills-anyone-can-run-against-our-live-record-h8n": "2026-12-24",
+    "dev.to/awais_manzoor/teaching-ai-coding-agents-to-write-playwright-tests-in-your-house-style-32ni": "2026-12-24",
+    "dev.to/haaaaaley/check-nine-billing-filter-labels-with-five-rows-3471": "2026-12-24",
+    "dev.to/niranjan_kurambhatti/stop-letting-coding-agents-grade-their-own-homework-browser-qa-via-mcp-l9": "2026-12-24",
+    "dev.to/ilya_mozerov_867dbdd91feb/a-url-was-not-a-youtube-url-gk-refused-half-of-what-its-readme-promised-and-saved-the-rest-one-2neo": "2026-12-24",
+    "dev.to/kanishk0901/savesurvivor-test-whether-user-data-survives-a-web-app-upgrade-ole": "2026-12-24",
+    "dev.to/keploy/mirroring-traffic-with-nginx-a-small-config-you-can-run-locally-1h4m": "2026-12-24",
+    "dev.to/kenahrens/a-spring-boot-upgrade-split-one-rate-limit-in-two-4o0d": "2026-12-24",
+    "dev.to/antirefusalapi/why-a-trailing-slash-can-turn-a-chat-completions-request-into-a-404-37mi": "2026-12-24",
+    "dev.to/simantdhakal/how-to-test-an-ai-chatbot-a-manual-qa-checklist-no-code-1k0f": "2026-12-24",
+    "dev.to/silviutech/a-mailbox-contract-for-playwright-retries-59k9": "2026-12-24",
+    "dev.to/deviqa-solutions/where-ai-actually-saves-time-in-qa-and-where-it-still-needs-human-review-4jp2": "2026-12-24",
+    "dev.to/isha_kumargupta_01fbbf71/7-mistakes-qa-engineers-make-when-testing-ai-chatbots-and-how-to-fix-them-52jn": "2026-12-24",
+    "dev.to/qalaburlreview/airconpe-58-the-gap-aria-roles-402h": "2026-12-24",
+    "medium.com/@shwetagulati.16march/llm-testing-vs-traditional-automation-whats-actually-different-452eaf18dfed": "2026-12-24",
+    "mykeralduxin.medium.com/autonomous-testing-levels-tools-limits-5209483afe74": "2026-12-24",
+    "medium.com/@michael-brown-/claude-code-skills-for-qa-engineers-7-skills-worth-building-8a87fe9bbb17": "2026-12-24",
+    "medium.com/@marketing_87790/ai-evaluation-for-qa-engineers-how-to-help-genai-applications-earn-trust-e528b517b373": "2026-12-24"
   }
 }
