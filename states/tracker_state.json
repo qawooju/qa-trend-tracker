@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:33:03.594715+09:00",
+  "updated": "2026-12-25T07:27:58.712005+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4548,6 +4548,25 @@
     "medium.com/@shwetagulati.16march/llm-testing-vs-traditional-automation-whats-actually-different-452eaf18dfed": "2026-12-24",
     "mykeralduxin.medium.com/autonomous-testing-levels-tools-limits-5209483afe74": "2026-12-24",
     "medium.com/@michael-brown-/claude-code-skills-for-qa-engineers-7-skills-worth-building-8a87fe9bbb17": "2026-12-24",
-    "medium.com/@marketing_87790/ai-evaluation-for-qa-engineers-how-to-help-genai-applications-earn-trust-e528b517b373": "2026-12-24"
+    "medium.com/@marketing_87790/ai-evaluation-for-qa-engineers-how-to-help-genai-applications-earn-trust-e528b517b373": "2026-12-24",
+    "aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore": "2026-12-25",
+    "aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick": "2026-12-25",
+    "openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-25",
+    "dev.to/thebluchip/validate-erp-csv-imports-before-they-reach-your-database-3e80": "2026-12-25",
+    "dev.to/devpy_9520/your-model-export-schema-accepts-an-omitted-groupids-field-4e9j": "2026-12-25",
+    "dev.to/roronoa_/an-absent-authorization-object-is-not-an-empty-model-grant-2iln": "2026-12-25",
+    "dev.to/zatify/a-small-python-regression-check-for-zatca-xml-test-fixtures-2nod": "2026-12-25",
+    "dev.to/sid007es/when-better-search-rankings-hide-missing-documents-4bjn": "2026-12-25",
+    "dev.to/sweepstashnet/a-browser-countdown-is-a-deadline-not-a-counter-52mg": "2026-12-25",
+    "dev.to/nabeelbaghoor/i-typed-25122026-into-my-holiday-hours-function-it-said-we-were-open-on-christmas-day-1kdg": "2026-12-25",
+    "dev.to/krshs90/my-static-auditor-was-wrong-here-is-what-i-missed-2cae": "2026-12-25",
+    "dev.to/vivekdaily_1122/how-do-you-test-a-livekit-voice-agent-a-complete-plan-with-unit-tests-agent-simulations-and-1j1b": "2026-12-25",
+    "dev.to/vivekdaily_1122/how-do-you-build-a-test-plan-for-a-vapi-voice-agent-a-worked-example-with-evals-and-simulations-520d": "2026-12-25",
+    "dev.to/technaom/5-ai-mobile-testing-tools-ranked-by-real-world-bug-detection-24ah": "2026-12-25",
+    "dev.to/waqarhabib_2/make-email-verification-tests-idempotent-with-one-inbox-per-run-4dbm": "2026-12-25",
+    "dev.to/muhammad_usman_sqa/ai-wrote-the-tests-from-the-code-did-they-check-the-ticket-3n5f": "2026-12-25",
+    "dev.to/madnessbrains_i/auditing-ai-generated-code-without-a-qa-team-why-live-context-beats-blind-automation-2i19": "2026-12-25",
+    "medium.com/@ecesaritas/ai-for-manual-testers-practical-ways-to-save-time-every-day-db49059cea39": "2026-12-25",
+    "medium.com/@jignect/appium-device-specific-failures-why-tests-pass-on-one-phone-and-fail-on-another-4b063943124a": "2026-12-25"
   }
 }
