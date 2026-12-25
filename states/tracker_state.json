@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T07:27:58.712005+09:00",
+  "updated": "2026-12-26T07:27:38.457474+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4567,6 +4567,26 @@
     "dev.to/muhammad_usman_sqa/ai-wrote-the-tests-from-the-code-did-they-check-the-ticket-3n5f": "2026-12-25",
     "dev.to/madnessbrains_i/auditing-ai-generated-code-without-a-qa-team-why-live-context-beats-blind-automation-2i19": "2026-12-25",
     "medium.com/@ecesaritas/ai-for-manual-testers-practical-ways-to-save-time-every-day-db49059cea39": "2026-12-25",
-    "medium.com/@jignect/appium-device-specific-failures-why-tests-pass-on-one-phone-and-fail-on-another-4b063943124a": "2026-12-25"
+    "medium.com/@jignect/appium-device-specific-failures-why-tests-pass-on-one-phone-and-fail-on-another-4b063943124a": "2026-12-25",
+    "dev.to/babycat/test-a-group-model-grant-with-two-accounts-and-one-change-44b3": "2026-12-26",
+    "dev.to/jack_chang/why-a-reminder-seven-days-early-can-arrive-an-hour-too-soon-5acb": "2026-12-26",
+    "dev.to/serverside_pivot/testing-an-mcp-pivot-table-when-the-total-is-right-but-the-cells-are-wrong-db1": "2026-12-26",
+    "dev.to/milivojqa/playwright-e2e-demo-13-tests-page-objects-and-ci-in-one-repo-23ne": "2026-12-26",
+    "dev.to/mondal_arka/playwright-typescript-how-to-handle-date-pickers-date-picker-automation-is-a-common-575g": "2026-12-26",
+    "dev.to/samfadigitalstack/12-testers-for-14-days-what-actually-breaks-google-play-closed-testing-and-how-to-fix-it-4mgk": "2026-12-26",
+    "dev.to/galagent/the-probe-is-an-intervention-seven-corrections-a-comment-thread-made-to-one-audit-design-5f71": "2026-12-26",
+    "dev.to/kathank_raithatha_57bc426/real-world-performance-issues-in-a-trading-app-with-measuresh-4al3": "2026-12-26",
+    "dev.to/mvplab/docs-that-fail-ci-how-agentdream-runs-its-readme-parses-every-documented-command-and-lints-its-3igf": "2026-12-26",
+    "dev.to/mvplab/how-do-you-test-a-memory-cleaner-without-an-llm-judge-inside-agentdream-benchmark-4od4": "2026-12-26",
+    "dev.to/lodar/5dive-phone-your-ai-employee-can-use-an-android-phone-480": "2026-12-26",
+    "dev.to/radarmakers/a-weekly-newsletter-built-from-database-rows-in-go-with-no-ai-step-3pd7": "2026-12-26",
+    "dev.to/waqarhabib_2/polling-an-inbox-in-tests-deadlines-backoff-and-useful-failures-5eko": "2026-12-26",
+    "dev.to/simantdhakal/excel-copilot-review-edits-undo-only-the-wrong-change-2dfh": "2026-12-26",
+    "dev.to/muhammad_usman_sqa/your-ai-agents-tests-passed-what-happens-when-one-setting-changes-17a5": "2026-12-26",
+    "dev.to/emree_demir/claude-code-jsonl-protokolle-offline-prufen-bevor-du-sie-teilst-2e22": "2026-12-26",
+    "medium.com/wingarc/%E7%B5%90%E5%B1%80%E6%9C%80%E5%BE%8C%E3%81%AF%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%81%AE%E8%A9%B1-ai%E6%99%82%E4%BB%A3%E3%82%92%E5%B1%85%E9%85%92%E5%B1%8B%E3%81%A7%E8%AA%9E%E3%81%A3%E3%81%9F%E3%82%89-0a1914f62e5a": "2026-12-26",
+    "medium.com/@assathish.30/ai-can-write-python-but-can-you-debug-it-why-qa-engineers-still-need-programming-fundamentals-d1a2847994a0": "2026-12-26",
+    "lyrablair.medium.com/which-selenium-alternative-can-a-manual-tester-maintain-without-coding-5941cad774d9": "2026-12-26",
+    "medium.com/skillstuff/ai-wrote-the-code-who-checks-the-tests-06e7b323fa1c": "2026-12-26"
   }
 }
