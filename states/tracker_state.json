@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T07:27:38.457474+09:00",
+  "updated": "2026-12-27T06:22:01.074674+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4587,6 +4587,25 @@
     "medium.com/wingarc/%E7%B5%90%E5%B1%80%E6%9C%80%E5%BE%8C%E3%81%AF%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E3%81%AE%E8%A9%B1-ai%E6%99%82%E4%BB%A3%E3%82%92%E5%B1%85%E9%85%92%E5%B1%8B%E3%81%A7%E8%AA%9E%E3%81%A3%E3%81%9F%E3%82%89-0a1914f62e5a": "2026-12-26",
     "medium.com/@assathish.30/ai-can-write-python-but-can-you-debug-it-why-qa-engineers-still-need-programming-fundamentals-d1a2847994a0": "2026-12-26",
     "lyrablair.medium.com/which-selenium-alternative-can-a-manual-tester-maintain-without-coding-5941cad774d9": "2026-12-26",
-    "medium.com/skillstuff/ai-wrote-the-code-who-checks-the-tests-06e7b323fa1c": "2026-12-26"
+    "medium.com/skillstuff/ai-wrote-the-code-who-checks-the-tests-06e7b323fa1c": "2026-12-26",
+    "dev.to/sudiptapatra/why-my-release-check-failed-while-ready-returned-200-g8j": "2026-12-27",
+    "dev.to/keypadmath/swap-the-two-groups-and-my-t-test-gave-a-different-p-value-9e0": "2026-12-27",
+    "dev.to/smtasker-official/why-two-posts-an-hour-apart-share-one-python-dict-key-4nhh": "2026-12-27",
+    "dev.to/charles_hajjar/your-agent-proposed-a-suspension-can-you-prove-the-account-lost-access-ijk": "2026-12-27",
+    "dev.to/utlyzelabs/which-job-can-an-ai-agent-start-a-512-case-queue-test-in-python-1hhe": "2026-12-27",
+    "dev.to/bestaitools-fr/pourquoi-la-somme-des-parts-arrondies-ne-tombe-pas-sur-le-total-et-comment-tester-la-correction-en-1dp3": "2026-12-27",
+    "dev.to/fengfan27/python-loaded-5-tests-called-my-parser-0-times-and-exited-successfully-3cg3": "2026-12-27",
+    "dev.to/kanta13jp1/web-accessibility-beyond-automated-scans-14-live-checked-specs-for-wcag-22-aa-wai-aria-apg--4512": "2026-12-27",
+    "dev.to/nitin33singh/my-coding-agent-said-done-heres-how-i-made-it-prove-it-and-spend-fewer-tokens-doing-it-4joe": "2026-12-27",
+    "dev.to/liam_k/i-built-an-android-testing-app-because-i-needed-testers-for-my-own-apps-26dp": "2026-12-27",
+    "dev.to/doubblelili/how-to-test-whether-a-local-ai-tool-really-works-offline-4e28": "2026-12-27",
+    "dev.to/waqarhabib_2/contract-testing-email-webhooks-fixtures-signatures-and-replay-safety-3kb3": "2026-12-27",
+    "dev.to/waqarhabib_2/assert-on-the-email-your-app-sent-not-the-one-you-hoped-for-b8h": "2026-12-27",
+    "dev.to/usifz/my-mock-api-passed-five-broken-clients-then-failed-all-five-4kal": "2026-12-27",
+    "dev.to/suriyan/your-ai-agent-says-done-heres-how-to-test-what-it-really-did-4l1h": "2026-12-27",
+    "medium.com/@suriyandhanapal/how-to-catch-an-ai-agent-thats-confidently-wrong-32f521c953bb": "2026-12-27",
+    "medium.com/@naztekinalp/ai-built-the-app-in-10-minutes-then-the-real-work-started-f0b747ccbbd1": "2026-12-27",
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-20-using-ai-to-write-reproducible-bug-reports-without-inventing-root-causes-1a9c2ecaf41f": "2026-12-27",
+    "medium.com/@sharma1997pushpak/bruno-scripts-and-request-chaining-stop-copy-pasting-tokens-and-ids-ep-7-7667b257438d": "2026-12-27"
   }
 }
