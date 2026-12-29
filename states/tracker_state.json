@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:27:59.048535+09:00",
+  "updated": "2026-12-30T08:03:20.454160+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4644,6 +4644,25 @@
     "medium.com/@daniel.dahlin/so-many-ai-testing-tools-how-do-you-choose-one-you-can-trust-8ce39d8f0b92": "2026-12-29",
     "blog.whiteprompt.com/from-screenshots-to-acceptance-criteria-using-ai-to-streamline-system-validation-in-pharma-a582e38c0a38": "2026-12-29",
     "mykeralduxin.medium.com/generative-ai-in-software-testing-real-use-cases-4a0d146b87dc": "2026-12-29",
-    "medium.com/@ramellabasenko/measure-before-you-improve-goal-question-metric-in-the-age-of-ai-b56a4dfc4747": "2026-12-29"
+    "medium.com/@ramellabasenko/measure-before-you-improve-goal-question-metric-in-the-age-of-ai-b56a4dfc4747": "2026-12-29",
+    "aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room": "2026-12-30",
+    "aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": "2026-12-30",
+    "blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong": "2026-12-30",
+    "dev.to/fullstackschool/oxlint-vs-eslint-the-same-bugs-until-oxlint-goes-quiet-47gl": "2026-12-30",
+    "dev.to/plingoweb/alegerea-bazei-de-comparatie-pentru-variatiile-de-pret-2o9o": "2026-12-30",
+    "dev.to/illaa-engineering/what-is-harness-engineering-how-to-control-what-an-ai-agent-can-do-31lf": "2026-12-30",
+    "dev.to/emilywilson380/a-2x2-fixture-table-for-the-model-editors-enabled-flag-1hjh": "2026-12-30",
+    "dev.to/galagent/twenty-per-arm-can-only-see-a-collapse-size-the-arm-before-you-read-the-result-298l": "2026-12-30",
+    "dev.to/chriscodes401/your-benchmark-is-lying-to-you-56ie": "2026-12-30",
+    "dev.to/mobmane/how-do-you-test-two-chrome-tabs-saving-at-once-a-contributor-request-from-cert-buddy-1afl": "2026-12-30",
+    "dev.to/gmuconsulting/deux-exports-a-10-000-eu-trois-erreurs-les-detecter-avec-nodejs-1o61": "2026-12-30",
+    "dev.to/tempmailora/email-verification-code-expiry-why-your-signup-flow-breaks-when-the-inbox-is-temporary-2668": "2026-12-30",
+    "dev.to/omarkhalil509/a-model-editor-fixture-where-enabled-and-allowed-lists-move-independently-3djj": "2026-12-30",
+    "dev.to/waqarhabib_2/testing-localized-signup-emails-without-a-shared-mailbox-4gjc": "2026-12-30",
+    "dev.to/erickribeiro/ai-in-qa-isnt-a-prompt-its-a-process-chn": "2026-12-30",
+    "dev.to/muhammad_usman_sqa/ai-added-more-tests-did-the-suite-get-better-or-just-bigger-43el": "2026-12-30",
+    "medium.com/@ashutosh_veriprajna/testing-ai-agents-production-failures-8aa366daba0c": "2026-12-30",
+    "medium.com/@rohitrawat462/artemis-an-ai-agent-that-can-test-your-android-app-on-a-real-device-102fcb9afcb8": "2026-12-30",
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-22-using-ai-to-plan-risk-based-testing-when-there-isnt-time-to-test-everything-3088aebac706": "2026-12-30"
   }
 }
