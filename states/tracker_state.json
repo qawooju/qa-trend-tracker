@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:52:00.086306+09:00",
+  "updated": "2026-12-29T10:27:59.048535+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4621,6 +4621,29 @@
     "medium.com/@prakarshgoel1575/seven-new-ai-models-in-eleven-days-the-tests-shouldnt-change-43154d7e1df9": "2026-12-28",
     "medium.com/@codinghoum/llms-for-qa-engineers-the-concepts-you-actually-need-ai-foundations-2-a82c7bd6050e": "2026-12-28",
     "blog.gopenai.com/we-had-one-month-to-build-an-ai-agent-fortunately-we-had-spent-three-years-preparing-for-it-30171d5a5d22": "2026-12-28",
-    "medium.com/@moshiur.sqa71/ai-in-sqa-part-21-using-ai-to-turn-production-incidents-into-regression-tests-that-actually-ac25e37fc977": "2026-12-28"
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-21-using-ai-to-turn-production-incidents-into-regression-tests-that-actually-ac25e37fc977": "2026-12-28",
+    "aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": "2026-12-29",
+    "aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview": "2026-12-29",
+    "engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community": "2026-12-29",
+    "netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4": "2026-12-29",
+    "aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock": "2026-12-29",
+    "blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": "2026-12-29",
+    "dev.to/beandlebondle/two-sse-and-long-polling-bugs-in-an-agent-messaging-client-and-how-we-fixed-them-49dn": "2026-12-29",
+    "dev.to/obsidianstudio/when-one-date-field-carries-two-time-zones-186p": "2026-12-29",
+    "dev.to/openonion/write-the-test-before-the-skill-benchmarking-agent-skills-with-co-benchmark-and-co-eval-2361": "2026-12-29",
+    "dev.to/_3c507e8a3e1e03e5f5ce5/my-browser-test-returned-results-at-360px-then-hung-at-the-next-width-3mi6": "2026-12-29",
+    "dev.to/officialmailkr/your-email-test-passed-can-the-recipient-open-the-file-1jll": "2026-12-29",
+    "dev.to/pete2121/native-android-e2e-testing-with-cypress-introducing-cypress-mobile-a6p": "2026-12-29",
+    "dev.to/dliting/foundations-of-program-verification-part-3-where-preconditions-go-and-how-strong-postconditions-410b": "2026-12-29",
+    "dev.to/hon6/a-python-test-that-catches-a-retry-limit-of-zero-turning-into-three-5goj": "2026-12-29",
+    "dev.to/vanessa_sastre/ai-security-testing-104-agentic-limits-over-reliance-and-explainability-cd": "2026-12-29",
+    "dev.to/bbt-zh/wan-quan-bi-dui-huan-shi-rang-claude-dang-ping-shen-yi-ji-osfoundry-de-eval-yao-ji-ti-fen-shu-cai-suan-shu-32dl": "2026-12-29",
+    "dev.to/jeffthoensen/jeff-thoensen-on-the-test-that-only-failed-in-ci-2ahd": "2026-12-29",
+    "dev.to/muhammad_usman_sqa/ai-wrote-the-tests-did-the-database-survive-the-cleanup-2hic": "2026-12-29",
+    "dev.to/arjunsh54473598/artificial-intelligence-in-test-automation-in-five-plain-terms-23ae": "2026-12-29",
+    "medium.com/@daniel.dahlin/so-many-ai-testing-tools-how-do-you-choose-one-you-can-trust-8ce39d8f0b92": "2026-12-29",
+    "blog.whiteprompt.com/from-screenshots-to-acceptance-criteria-using-ai-to-streamline-system-validation-in-pharma-a582e38c0a38": "2026-12-29",
+    "mykeralduxin.medium.com/generative-ai-in-software-testing-real-use-cases-4a0d146b87dc": "2026-12-29",
+    "medium.com/@ramellabasenko/measure-before-you-improve-goal-question-metric-in-the-age-of-ai-b56a4dfc4747": "2026-12-29"
   }
 }
