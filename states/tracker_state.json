@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:03:20.454160+09:00",
+  "updated": "2026-12-31T08:47:42.270168+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4663,6 +4663,31 @@
     "dev.to/muhammad_usman_sqa/ai-added-more-tests-did-the-suite-get-better-or-just-bigger-43el": "2026-12-30",
     "medium.com/@ashutosh_veriprajna/testing-ai-agents-production-failures-8aa366daba0c": "2026-12-30",
     "medium.com/@rohitrawat462/artemis-an-ai-agent-that-can-test-your-android-app-on-a-real-device-102fcb9afcb8": "2026-12-30",
-    "medium.com/@moshiur.sqa71/ai-in-sqa-part-22-using-ai-to-plan-risk-based-testing-when-there-isnt-time-to-test-everything-3088aebac706": "2026-12-30"
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-22-using-ai-to-plan-risk-based-testing-when-there-isnt-time-to-test-everything-3088aebac706": "2026-12-30",
+    "techblog.lycorp.co.jp/ko/medallion-qa-test-data": "2026-12-31",
+    "aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters": "2026-12-31",
+    "aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore": "2026-12-31",
+    "aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick": "2026-12-31",
+    "blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": "2026-12-31",
+    "dev.to/__0479ba/my-frontend-review-tool-flagged-five-missing-controls-one-menu-brought-them-all-back-2ajb": "2026-12-31",
+    "dev.to/codecpp_5026/monkeyai-model-editor-a-grant-list-that-isnt-an-access-decision-nnj": "2026-12-31",
+    "dev.to/marencrest5138/how-to-list-email-sending-domains-for-media-bounce-replay-audit-1odk": "2026-12-31",
+    "dev.to/dhanushkumarsivaji/the-path-to-ai-fde-81-evaluating-agents-answers-and-trajectories-4651": "2026-12-31",
+    "dev.to/jpaquay/building-endstateevalharnesspy-catching-post-restart-agent-regressions-with-zero-dependencies-4led": "2026-12-31",
+    "dev.to/wevosoft-ge/5-invisible-seo-bugs-from-our-own-site-audit-and-how-to-catch-them-5dhf": "2026-12-31",
+    "dev.to/applab_743/monkeyai-billing-filters-assert-row-ids-not-totals-10b2": "2026-12-31",
+    "dev.to/diagnify/how-an-emr-progress-bar-can-reach-100-with-nothing-sent-37nn": "2026-12-31",
+    "dev.to/fullstackschool/pgisready-says-yes-while-your-init-scripts-are-still-running-3f33": "2026-12-31",
+    "dev.to/fedor_sergeev/how-i-tested-78-redirects-with-python-after-moving-my-site-4kdg": "2026-12-31",
+    "dev.to/aitestlab/qa-quality-key-metrics-every-software-team-should-track-4l07": "2026-12-31",
+    "dev.to/juniordcoder/an-escrow-balance-cant-tell-you-who-gets-paid-4llg": "2026-12-31",
+    "dev.to/safedevkit/i-built-an-ad-free-qa-playwright-practice-playground-with-native-shadow-dom-iframes-a-2j59": "2026-12-31",
+    "medium.com/@michael-brown-/qa-engineer-salary-in-2027-what-ai-skills-add-d886b9bed6e9": "2026-12-31",
+    "medium.com/@jonas.menesklou/should-we-build-our-own-ai-test-automation-or-buy-a-tool-77ef25052a03": "2026-12-31",
+    "medium.com/@jonas.menesklou/does-an-ai-testing-agent-remember-how-your-app-works-or-start-from-zero-every-run-170453bc4e98": "2026-12-31",
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-23-using-ai-to-write-and-maintain-test-documentation-that-people-actually-read-4318e9747acd": "2026-12-31",
+    "medium.com/@brolly-academy/playwright-training-in-hyderabad-can-you-test-keyboard-navigation-67224332b318": "2026-12-31",
+    "medium.com/digigeek/agentic-ais-hidden-crisis-is-test-debt-67bb2faff194": "2026-12-31",
+    "medium.com/@yasinbulgan/fix-your-flaky-tests-before-you-show-them-to-an-ai-3086ea39aa9d": "2026-12-31"
   }
 }
