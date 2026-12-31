@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:47:42.270168+09:00",
+  "updated": "2027-01-01T08:08:10.162162+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4688,6 +4688,27 @@
     "medium.com/@moshiur.sqa71/ai-in-sqa-part-23-using-ai-to-write-and-maintain-test-documentation-that-people-actually-read-4318e9747acd": "2026-12-31",
     "medium.com/@brolly-academy/playwright-training-in-hyderabad-can-you-test-keyboard-navigation-67224332b318": "2026-12-31",
     "medium.com/digigeek/agentic-ais-hidden-crisis-is-test-debt-67bb2faff194": "2026-12-31",
-    "medium.com/@yasinbulgan/fix-your-flaky-tests-before-you-show-them-to-an-ai-3086ea39aa9d": "2026-12-31"
+    "medium.com/@yasinbulgan/fix-your-flaky-tests-before-you-show-them-to-an-ai-3086ea39aa9d": "2026-12-31",
+    "aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform": "2027-01-01",
+    "dev.to/complicorp/what-a-manual-wcag-audit-checks-on-websites-and-web-apps-4k06": "2027-01-01",
+    "dev.to/complicorp/how-to-choose-a-section-508-testing-company-9-questions-to-ask-before-you-hire-4ba": "2027-01-01",
+    "dev.to/vibie_ai/ai-agent-failure-analysis-what-165-gaia-questions-showed-us-443b": "2027-01-01",
+    "dev.to/tyrboai/how-we-test-an-ai-made-game-before-you-ever-play-it-188j": "2027-01-01",
+    "dev.to/nexodeia/como-probar-automaticamente-planes-de-clase-generados-con-ia-usando-python-2027-8de": "2027-01-01",
+    "dev.to/dliting/foundations-of-program-verification-part-6-how-to-judge-whether-a-verification-result-is-2o6l": "2027-01-01",
+    "dev.to/smsbulk_api/automating-sms-otp-login-tests-with-playwright-and-a-virtual-number-api-5cd3": "2027-01-01",
+    "dev.to/alxtikhonov/latency-budget-in-ci-a-checklist-for-api-tests-42p4": "2027-01-01",
+    "dev.to/smsbulk_api/testing-sms-otp-flows-end-to-end-in-ci-with-a-virtual-number-api-2g9a": "2027-01-01",
+    "dev.to/mahendra_navale_0cd194502/memora-benchmark-plan-durable-memory-vs-context-stuffing-m5": "2027-01-01",
+    "dev.to/harrisonford3572/dkim-signing-keys-rotate-the-email-domain-without-conflating-support-delivery-state-3k1d": "2027-01-01",
+    "dev.to/waqarhabib_2/assert-the-whole-reset-flow-not-just-the-reset-email-1ce0": "2027-01-01",
+    "dev.to/muhammad_usman_sqa/ai-made-ci-green-did-it-fix-the-code-or-change-the-tests-3bj": "2027-01-01",
+    "dev.to/oren_cohen_c89d87588dff94/two-ai-reviewers-are-not-two-pairs-of-eyes-1gjp": "2027-01-01",
+    "medium.com/@neil.matillano/ai-in-qa-2026-what-worked-what-did-not-what-comes-next-41424142a5ec": "2027-01-01",
+    "medium.com/@moshiur.sqa71/appium-tests-that-dont-flake-locators-waits-and-app-state-i-actually-trust-347e9a5652b5": "2027-01-01",
+    "medium.com/@cheparsky/ai-in-testing-17-i-checked-my-2026-predictions-heres-what-i-expect-in-2027-7e310e7c73fc": "2027-01-01",
+    "medium.com/@rohannniggam/fractional-qa-consultant-ai-release-gate-advisor-in-india-how-saas-teams-ship-without-06f936e07002": "2027-01-01",
+    "medium.com/@antongulin/one-sentence-made-an-ai-agent-turn-red-tests-green-6e39bc57cab9": "2027-01-01",
+    "medium.com/@ArpitChoubey9/32-of-my-39-playwright-test-runs-didnt-pass-so-i-rebuilt-the-framework-with-claude-code-31c3b1bdef00": "2027-01-01"
   }
 }
