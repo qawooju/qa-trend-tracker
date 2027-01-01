@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:08:10.162162+09:00",
+  "updated": "2027-01-02T08:14:09.540860+09:00",
   "sent": {
     "dev.to/jamescantor38/ai-testing-explained-a-2025-guide-for-modern-qa-teams-2hjp": "2026-03-07",
     "techblog.lycorp.co.jp/ko/safety-and-cost-saving-why-separate-guardrails-are-necessary": "2026-03-07",
@@ -4709,6 +4709,24 @@
     "medium.com/@cheparsky/ai-in-testing-17-i-checked-my-2026-predictions-heres-what-i-expect-in-2027-7e310e7c73fc": "2027-01-01",
     "medium.com/@rohannniggam/fractional-qa-consultant-ai-release-gate-advisor-in-india-how-saas-teams-ship-without-06f936e07002": "2027-01-01",
     "medium.com/@antongulin/one-sentence-made-an-ai-agent-turn-red-tests-green-6e39bc57cab9": "2027-01-01",
-    "medium.com/@ArpitChoubey9/32-of-my-39-playwright-test-runs-didnt-pass-so-i-rebuilt-the-framework-with-claude-code-31c3b1bdef00": "2027-01-01"
+    "medium.com/@ArpitChoubey9/32-of-my-39-playwright-test-runs-didnt-pass-so-i-rebuilt-the-framework-with-claude-code-31c3b1bdef00": "2027-01-01",
+    "dev.to/oussamabuilds/save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplication-checklist-2i00": "2027-01-02",
+    "dev.to/toptech5419/no-proof-no-date-how-i-check-what-ai-tells-me-2jea": "2027-01-02",
+    "dev.to/plingoweb/verificari-automate-de-calitate-pentru-datele-de-produs-3b6p": "2027-01-02",
+    "dev.to/leobernazzoli/i-ran-my-test-suite-under-60-personal-git-settings-2c0d": "2027-01-02",
+    "dev.to/brentf_io/my-ai-reviewer-found-the-bug-it-never-saw-the-fix-4nb9": "2027-01-02",
+    "dev.to/gtkrshnaaa/keeping-an-ast-reference-oracle-right-next-to-the-jit-in-nevaarize-programming-language-c6h": "2027-01-02",
+    "dev.to/rahib_khan/mutation-testing-in-c-all-my-tests-passed-so-i-broke-the-code-on-purpose-7dj": "2027-01-02",
+    "dev.to/agustin_v_startari/your-hospital-policy-changed-one-verb-who-authorized-the-new-rule-1ncp": "2027-01-02",
+    "dev.to/dliting/foundations-of-program-verification-part-7-eliminating-inequalities-and-proving-unsatisfiability-2jk": "2027-01-02",
+    "dev.to/autonomidev/what-did-a-correct-ai-code-edit-cost-3pf5": "2027-01-02",
+    "dev.to/waqarhabib_2/your-email-tests-need-a-clock-not-just-an-inbox-3fph": "2027-01-02",
+    "dev.to/testerpath/ai-testing-tools-for-manual-testers-7-that-actually-help-2fkc": "2027-01-02",
+    "dev.to/muhammad_usman_sqa/ai-fixed-the-leap-day-test-did-it-fix-the-leap-day-bug-2j36": "2027-01-02",
+    "medium.com/@ashwin.karangutkar/why-your-playwright-retries-keep-failing-and-how-to-fix-it-5637fc6576fb": "2027-01-02",
+    "medium.com/@moshiur.sqa71/ai-in-sqa-part-24-using-ai-to-review-accessibility-test-results-without-treating-a-scan-as-an-956068bd0977": "2027-01-02",
+    "medium.com/@ArpitChoubey9/i-gave-claude-code-my-2023-selenium-repo-fb456138a913": "2027-01-02",
+    "medium.com/@bluudit/your-ai-agent-can-build-a-jmeter-test-plan-but-can-you-trust-the-load-test-06fc73e55756": "2027-01-02",
+    "medium.com/@ArpitChoubey9/your-llm-application-passes-functional-tests-but-is-its-ai-actually-correct-37ff1b901bac": "2027-01-02"
   }
 }
